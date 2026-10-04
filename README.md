@@ -1,4 +1,4 @@
-# Valorant Res Changer
+# Valorant Resolution Changer
 
 A small Windows tool that switches your screen resolution for Valorant automatically, with true stretch (no black bars).
 
@@ -39,7 +39,7 @@ Everything is written to `debug.log` (a fresh file each launch), which helps whe
 
 ---
 
-## Why it is limited (blame Windows)
+## Why it is limited
 
 **No automatic colours.** I wanted the app to also switch your Valorant colours (brightness, contrast, gamma, vibrance). It cannot, because of how Windows works:
 
