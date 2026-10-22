@@ -31,7 +31,7 @@ A small Windows tool that switches your screen resolution for Valorant automatic
 
 ## Other things
 
-- Settings and the log file are saved in `%LOCALAPPDATA%\ValorantRes`.
+- Settings and the log file are saved in `%LOCALAPPDATA%\Redux`.
 - If the app is ever force-closed or the PC loses power, open it and press **RESTORE DEFAULT** to get your screen back to normal.
 - Windows may show an "unknown publisher" warning because the file is not code-signed. Choose More info > Run anyway.
 - Match detection depends on the Riot Client, so a Riot update can break it.
