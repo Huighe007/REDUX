@@ -23,7 +23,7 @@ A small Windows tool that switches your screen resolution for Valorant automatic
 
 ## How to use
 
-1. Run `ValorantRes.exe` and accept the administrator prompt.
+1. Run `Redux.exe` and accept the administrator prompt.
 2. Choose your **Lobby/default res** and **Match res**.
 3. Set your saturation if you want.
 4. Click **Start auto mode** and open Valorant.
