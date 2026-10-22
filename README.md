@@ -1,4 +1,4 @@
-# Valorant Resolution Changer
+# REDUX (Valorant Resolution + Color Changer)
 
 A small Windows tool that switches your screen resolution for Valorant automatically, with true stretch (no black bars), and lets you adjust saturation during a match.
 
